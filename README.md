@@ -95,27 +95,6 @@ A dual-pipeline backend serving citizen-facing fraud Q&A and investigator-facing
 
 <br/>
 
-## GitHub Stats
-
-<div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=the-curious-lad&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=the-curious-lad&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" />
-</div>
-
-<div align="center">
-<img src="https://streak-stats.demolab.com?user=the-curious-lad&theme=tokyonight&hide_border=true&background=0D1117&stroke=58A6FF&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" />
-</div>
-
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=the-curious-lad&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=58a6ff&line=58a6ff&point=c9d1d9" width="100%"/>
-</div>
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/the-curious-lad/the-curious-lad/output/snake-dark.svg" width="100%" alt="contribution snake animation" />
-</div>
-
-<br/>
-
 ## Competitive Programming
 
 <div align="center">
